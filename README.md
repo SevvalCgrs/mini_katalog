@@ -19,6 +19,12 @@ Flutter ile geliştirilmiş, kullanıcıların kupa bardak modellerini inceleyeb
 - **Flutter SDK** & **Dart**
 - **Material Design** (Harici paket kullanılmadan temel widget yapısı ile geliştirilmiştir.)
 
+ ## Kullanılan Teknolojiler ve Sürüm Bilgisi
+- **Flutter SDK:** 3.50.3 (Stable)
+- **Dart SDK:** 3.14.3
+- **DevTools:** 2.61.0
+- **Material Design:** Harici paket kullanılmadan temel widget yapısı ile geliştirilmiştir.
+
 ## Nasıl Çalıştırılır?
 1. Projeyi bilgisayarınıza klonlayın:
    ```bash
