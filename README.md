@@ -37,4 +37,4 @@ Flutter ile geliştirilmiş, kullanıcıların kupa bardak modellerini inceleyeb
 ## Ekran Görüntüleri
 
 | Ana Sayfa | 250 ₺ Altı Filtresi | Ürün Detay | Sepet |
-| ![Ana Sayfa](screenshots/ana_sayfa.png) | ![Filtre](screenshots/firsat_filtresi.png) | ![Detay](screenshots/urun_detay.png) | ![Sepet](screenshots/sepet.png) |
+| ![Ana Sayfa](screenshots/ana_sayfa.png) | ![Filtre](screenshots/firsat_penceresi.png) | ![Detay](screenshots/urun_detay.png) | ![Sepet](screenshots/sepet.png) |
